@@ -6,7 +6,7 @@ The scraper focuses on properties with unpaid property taxes and extracts struct
 
 ---
 
-## 🔍 Data Collected
+## Data Collected
 
 For each property record, the scraper collects:
 
@@ -21,7 +21,7 @@ All collected data is saved into a CSV file for easy review in Excel or Google S
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3
 - Selenium
@@ -30,7 +30,7 @@ All collected data is saved into a CSV file for easy review in Excel or Google S
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 The website used for Jackson County does not expose a traditional paginated table or API.  
 Instead, each property record is loaded individually through a form-based interface.
@@ -54,7 +54,7 @@ This approach is reliable, avoids unnecessary page interactions, and allows the 
 
 ---
 
-## 🚦 Responsible Scraping
+## Responsible Scraping
 
 - Only publicly accessible data is collected
 - No authentication, login, or private endpoints are used
