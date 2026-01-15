@@ -40,12 +40,12 @@ Instead, each property record is loaded individually through a form-based interf
 Jackson County’s delinquent tax system loads one property record per page and navigates between records using a sequential index parameter in the URL.
 
 Rather than repeatedly clicking the “Next” button, the scraper directly accesses each record using a stable index-based URL structure:
-
+```
 /browseall.asp?index=0
 /browseall.asp?index=1
 /browseall.asp?index=2
 ...
-
+```
 
 The scraper iterates through these index values sequentially, loading one record at a time.  
 A built-in delay is used between requests to remain gentle on the website and comply with public-access usage expectations.
